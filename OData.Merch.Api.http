@@ -1,0 +1,6 @@
+@OData.Merch.Api_HostAddress = http://localhost:5190
+
+GET {{OData.Merch.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
